@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Upload your resume PDF to compare your skills against checked Data Analyst fresher openings in India.">
+  <title>Fresher Job Match</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f766e'/%3E%3Crect x='6' y='18' width='5' height='8' rx='1.5' fill='%23ffffff'/%3E%3Crect x='13.5' y='12' width='5' height='14' rx='1.5' fill='%23ffffff'/%3E%3Crect x='21' y='6' width='5' height='20' rx='1.5' fill='%23c7d2fe'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+
+  <main class="shell">
+    <header class="hero">
+      <div class="eyebrow">
+        <span class="role-pill" aria-hidden="true">
+          <svg viewBox="0 0 16 16" width="12" height="12" fill="currentColor"><rect x="1.5" y="9" width="3" height="5.5" rx="0.8"/><rect x="6.5" y="5.5" width="3" height="9" rx="0.8"/><rect x="11.5" y="2" width="3" height="12.5" rx="0.8"/></svg>
+        </span>
+        <span>Data Analyst Freshers · India</span>
+      </div>
+
+      <h1 id="title">Fresher Job Match</h1>
+      <p id="intro">Upload a text-based PDF resume to see which Data Analyst fresher openings align with the skills on your page — and which skills to build next.</p>
+
+      <div class="skill-tags" aria-label="Example skills checked for Data Analyst fresher roles">
+        <span class="skill-tag">SQL</span>
+        <span class="skill-tag">Excel</span>
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">Power BI / Tableau</span>
+        <span class="skill-tag">Statistics</span>
+      </div>
+
+      <ol class="steps" aria-label="How it works">
+        <li class="step">
+          <span class="step-num" aria-hidden="true">01</span>
+          <span class="step-text">
+            <strong>Add your PDF</strong>
+            <span>Text-based, up to 5 MB</span>
+          </span>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">02</span>
+          <span class="step-text">
+            <strong>Skill check</strong>
+            <span>Matched in your browser</span>
+          </span>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">03</span>
+          <span class="step-text">
+            <strong>Compare roles</strong>
+            <span>See gaps before applying</span>
+          </span>
+        </li>
+      </ol>
+    </header>
+
+    <form id="form" class="card">
+      <div class="card-head">
+        <div class="card-head-accent" aria-hidden="true"></div>
+        <div>
+          <h2>Resume &amp; profile details</h2>
+          <p>Use a text-based PDF so skills can be read properly. Scanned image resumes cannot be matched.</p>
+        </div>
+      </div>
+
+      <div class="fields">
+        <label class="field">
+          <span class="field-label">Full name</span>
+          <input name="name" required maxlength="80" autocomplete="name" placeholder="e.g. Aarav Sharma">
+        </label>
+
+        <div class="field-row">
+          <label class="field">
+            <span class="field-label">Email address</span>
+            <input name="email" type="email" required maxlength="120" autocomplete="email" placeholder="you@example.com">
+          </label>
+          <label class="field">
+            <span class="field-label">Mobile number <span class="field-hint">(India)</span></span>
+            <span class="phone-wrap">
+              <span class="phone-prefix" aria-hidden="true">+91</span>
+              <input name="phone" type="tel" inputmode="numeric" required pattern="[6-9][0-9]{9}" title="10-digit mobile number" autocomplete="tel-national" placeholder="9876543210">
+            </span>
+          </label>
+        </div>
+
+        <label class="field">
+          <span class="field-label">Pass-out year</span>
+          <select name="passout_year" required>
+            <option value="">Select your pass-out year</option>
+            <option>2025</option><option>2026</option><option>2027</option><option value="0">Other</option>
+          </select>
+        </label>
+
+        <label class="field field-file">
+          <span class="field-label">Resume <span class="field-hint">(PDF only, max 5 MB)</span></span>
+          <span class="dropzone">
+            <span class="dropzone-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            </span>
+            <span class="dropzone-copy">Choose your Data Analyst fresher resume PDF</span>
+            <span class="dropzone-sub">Exported from Word, Google Docs, or Overleaf works best</span>
+            <input name="resume" type="file" accept="application/pdf" required>
+          </span>
+        </label>
+      </div>
+
+      <div class="consent-box">
+        <label class="check"><input type="checkbox" name="consent" required>
+          <span>I agree to share my details and resume with Bytecode, and to be contacted about internships and training.</span></label>
+        <label class="check check-secondary"><input type="checkbox" name="intern">
+          <span>Consider me for internships.</span></label>
+      </div>
+
+      <button type="submit" class="btn-primary">
+        <span>Show my matches</span>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </button>
+
+      <p class="disclaimer">Sharing your resume checks skill overlap against listed openings. It does not guarantee a job or an internship.</p>
+
+      <p id="status" role="status"></p>
+    </form>
+
+    <section id="results" class="results" hidden>
+      <div class="results-head">
+        <h2>Matching openings</h2>
+        <span class="results-sub">Sorted by skill overlap</span>
+      </div>
+      <div id="list" class="job-list"></div>
+    </section>
+
+    <footer class="footer">To delete your details, email <a id="contact"></a>.</footer>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
